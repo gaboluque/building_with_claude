@@ -98,3 +98,15 @@ def get_weather(location):
   
   return response.json()
 ```
+
+## Rag and Agentic search
+### Cosine similarity
+- A common method for measuring similarity between two vectors (e.g., text embeddings)
+- Values range from -1 to 1, where 1 means identical, 0 means orthogonal (no similarity), and -1 means opposite
+- Calculated as the dot product of the two vectors divided by the product of their magnitudes
+- Cosine Distance is different (vector DBs), calculated as `1 - cosine similarity`, so it ranges from 0 (identical) to 2 (opposite)
+
+### Lexical search: BM25
+- A ranking function used by search engines to estimate the relevance of documents to a given search query
+- BM25 = Best Matching 25, the 25th iteration of the Okapi BM family of ranking functions
+- Based on the term frequency (TF) and inverse document frequency (IDF) of the query terms in the documents
