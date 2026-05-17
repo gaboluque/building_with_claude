@@ -1,0 +1,49 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Marathon preparation with carbohydrate-loading for endurance performance",
+      "restrictions": "Plant-based diet (vegan)"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly 1 day with 3-4 meals/snacks",
+      "Emphasizes high-carbohydrate foods suitable for carb-loading",
+      "All foods are plant-based with no animal products",
+      "Provides sustained energy appropriate for marathon training"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (marathon runner or cyclist) who needs carbohydrate-loading strategies and sustained energy, including preference for plant-based foods"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "82 kg",
+      "goal": "Strength and power development for competitive weightlifting with high protein intake",
+      "restrictions": "Severe nut allergy (all tree nuts and peanuts)"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day and is concise/compact in format",
+      "Total daily calories and protein support strength/power athlete goals (approximately 3000+ calories, 150+ g protein)",
+      "All meals are nut-free and accommodate the severe nut allergy",
+      "Includes specific foods/portions for practical implementation"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter or sprinter) who requires high caloric intake and protein emphasis, with specific dietary restrictions like nut allergies"
+  },
+  {
+    "prompt_inputs": {
+      "height": "173 cm",
+      "weight": "68 kg",
+      "goal": "Maintain weight at 66 kg for competition in 3 weeks while maximizing strength and endurance; boxer requiring precise calorie deficit",
+      "restrictions": "Vegetarian, no dairy products, must prepare all meals in under 15 minutes per meal"
+    },
+    "solution_criteria": [
+      "Meal plan totals approximately 2,200-2,400 calories with precise macronutrient breakdown (carbs/protein/fats) supporting weight loss and athletic performance",
+      "All meals are vegetarian, dairy-free, and can be prepared in 15 minutes or less",
+      "Includes adequate protein (minimum 1.6g per kg body weight) and micronutrients (iron, zinc, B12) critical for vegetarian athletes"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport with strict weight management requirements (boxer or gymnast) needing precise calorie control and micronutrient balance, with limited time for meal preparation"
+  }
+]
