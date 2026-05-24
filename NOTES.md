@@ -110,3 +110,15 @@ def get_weather(location):
 - A ranking function used by search engines to estimate the relevance of documents to a given search query
 - BM25 = Best Matching 25, the 25th iteration of the Okapi BM family of ranking functions
 - Based on the term frequency (TF) and inverse document frequency (IDF) of the query terms in the documents
+
+
+## MCP
+### Resources
+- Resources are a core primitive in the Model Context Protocol (MCP) that allow servers to expose data and content that can be read by clients and used as context for LLM interactions.
+- Resources are designed to be application-controlled, meaning that the client application can decide how and when they should be used. Different MCP clients may handle resources differently. For example:
+
+  - Claude Desktop currently requires users to explicitly select resources before they can be used
+  - Other clients might automatically select resources based on heuristics
+  - Some implementations may even allow the AI model itself to determine which resources to use
+
+Server authors should be prepared to handle any of these interaction patterns when implementing resource support. In order to expose data to models automatically, server authors should use a model-controlled primitive such as Tools.
