@@ -11,4 +11,4 @@ Notebook-based lessons from the course. Each numbered folder corresponds to a co
 | [05_rag_agentic_search](05_rag_agentic_search)                        | Chunking, embeddings, vector DB, BM25, hybrid retrieval                |
 | [06_claude_features](06_claude_features)                              | Extended thinking, vision, citations, prompt caching, code execution   |
 
-All notebooks expect to be run from inside their folder and import shared helpers via `sys.path.append("../..")` so they can pull `client`, `add_user_message`, `add_assistant_message`, and `text_from_message` from the repo-root `helpers.py`.
+All notebooks expect to be run from inside their folder and import shared helpers via `sys.path.append("../..")` so they can pull `client`, `add_user_message`, `add_assistant_message`, and `text_from_message` from `basics/helpers.py`.
