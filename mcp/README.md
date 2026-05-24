@@ -1,6 +1,17 @@
 # MCP Chat
 
-MCP Chat is a command-line interface application that enables interactive chat capabilities with AI models through the Anthropic API. The application supports document retrieval, command-based prompts, and extensible tool integrations via the MCP (Model Control Protocol) architecture.
+Small CLI chat backed by the Anthropic API that talks to a local MCP (Model Context Protocol) server. This module ties everything together — tool use, prompts, and resource handling — through the MCP standard.
+
+What this folder demonstrates from the course:
+
+- **`mcp_server.py`** — An MCP server that exposes a `docs` dictionary as resources, plus tools and prompts the client can discover.
+- **`mcp_client.py`** — An MCP client that connects to the server, lists its tools/resources/prompts, and forwards them to Claude.
+- **`core/`** — The chat loop wiring: `claude.py` (API calls), `tools.py` (tool dispatch), `chat.py` / `cli_chat.py` (conversation state + REPL), `cli.py` (prompt-toolkit UI with `@` resource lookup and `/` slash-commands).
+- **`main.py`** — Entry point that spawns the server, hooks up the client, and starts the CLI.
+
+---
+
+MCP Chat is a command-line interface application that enables interactive chat capabilities with AI models through the Anthropic API. The application supports document retrieval, command-based prompts, and extensible tool integrations via the MCP (Model Context Protocol) architecture.
 
 ## Prerequisites
 
