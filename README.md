@@ -14,3 +14,7 @@ The course covers everything needed to ship real applications on top of the Anth
 6. **Claude Features** — Extended thinking, vision (images & PDFs), citations, prompt caching, and the code-execution tool.
 7. **MCP (Model Context Protocol)** — Spinning up an MCP server that exposes documents, tools and prompts, and wiring an MCP client into a CLI chat with the Claude API.
 
+## Beyond the course
+
+- **`workflows/routing/`** — A marketing-campaign generator that demonstrates the **routing workflow** pattern (per Anthropic's *Building Effective Agents*). A Haiku router classifies the brief's tone into `educational | funny | serious` and dispatches to a tone-specific handler with its own system prompt, temperature, and JSON output shape. Route persists across refinement turns; a second Haiku call detects tone-switch intent in natural language.
+
